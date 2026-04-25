@@ -1,0 +1,22 @@
+# Entornos virtuales
+venv/
+env/
+.mlops/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+
+# Datos y modelos (gestionados por DVC)
+models/
+data/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# DVC temporal
+.dvc/tmp
+
+# Secretos
+.env
