@@ -1,22 +1,19 @@
 # Entornos virtuales
 venv/
-env/
 .mlops/
 
 # Cachés de Python
-__pycache__/
+pycache/
 *.py[cod]
 
-# Datos y modelos (gestionados por DVC)
-models/
-data/
+# Datos y Modelos (serán gestionados por DVC)
+models/.pkl
+models/.joblib
 
-# MLflow
+# MLflow local
 mlruns/
 mlartifacts/
 
-# DVC temporal
-.dvc/tmp
-
 # Secretos
 .env
+/model.pkl
