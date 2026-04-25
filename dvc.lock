@@ -1,0 +1,21 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python src/train.py
+    deps:
+    - path: data/raw/synthetic_heart_disease_dataset.csv
+      hash: md5
+      md5: 49821b3037fe8cbb01d1f72faafa3c7d
+      size: 4317616
+      isexec: true
+    - path: src/train.py
+      hash: md5
+      md5: 240b7c7539bc8b001364276f246238d0
+      size: 1276
+      isexec: true
+    outs:
+    - path: models/model.pkl
+      hash: md5
+      md5: e68bb97eac87efb543d50a42de7db5de
+      size: 1479
+      isexec: true
