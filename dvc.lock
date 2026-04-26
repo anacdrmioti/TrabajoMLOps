@@ -10,12 +10,12 @@ stages:
       isexec: true
     - path: src/train.py
       hash: md5
-      md5: 240b7c7539bc8b001364276f246238d0
-      size: 1276
+      md5: aa70cc47e042c947708b53d1ec04c644
+      size: 2900
       isexec: true
     outs:
-    - path: models/model.pkl
+    - path: models/
       hash: md5
-      md5: e68bb97eac87efb543d50a42de7db5de
-      size: 1479
-      isexec: true
+      md5: 9325c1354709cb974a0478e3844f8293.dir
+      size: 38017961
+      nfiles: 3

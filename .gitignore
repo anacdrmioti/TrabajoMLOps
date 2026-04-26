@@ -17,3 +17,6 @@ mlartifacts/
 # Secretos
 .env
 /model.pkl
+/models
+
+mlflow.db

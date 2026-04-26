@@ -5,4 +5,4 @@ stages:
       - src/train.py
       - data/raw/synthetic_heart_disease_dataset.csv
     outs:
-      - models/model.pkl
+      - models/
