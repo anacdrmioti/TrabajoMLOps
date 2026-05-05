@@ -65,9 +65,7 @@ def run_training():
         random_state=42
     )
 
-    # =========================
     # RUN 1 → Logistic Regression
-    # =========================
 
     logreg_model = LogisticRegression(
         max_iter=1000
@@ -82,9 +80,7 @@ def run_training():
         y_test=y_test
     )
 
-    # =========================
     # RUN 2 → Random Forest
-    # =========================
 
     rf_model_v1 = RandomForestClassifier(
         n_estimators=200,
@@ -101,9 +97,7 @@ def run_training():
         y_test=y_test
     )
 
-    # =========================
     # RUN 3 → Random Forest tuned
-    # =========================
 
     rf_model_v2 = RandomForestClassifier(
         n_estimators=300,
